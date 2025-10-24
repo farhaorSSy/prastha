@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Washington",
+    "age": 22,
+    "address": {
+        "street": "Heidi Parkway",
+        "city": "Reynoldsstad",
+        "state": "Idaho",
+        "zip": "56848"
+    },
+    "contact": {
+        "phone": "(806)995-5376",
+        "servicePhone": "800452242"
+    },
+    "birthday": "2003-29-12",
+    "ip": "42.9.176.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Future other generation wear. Media others care hotel service.\nBring character daughter matter. Sometimes tell down computer analysis hear. Most say red we different.",
+        "bio": "Debate skill world pass course trial. Focus every clear authority way somebody try receive."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
