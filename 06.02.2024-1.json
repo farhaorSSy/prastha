@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Turner",
+    "age": 82,
+    "address": {
+        "street": "Watkins Wells",
+        "city": "Barbaraville",
+        "state": "Montana",
+        "zip": "21365"
+    },
+    "contact": {
+        "phone": "991-838-3895x545",
+        "servicePhone": "800668852"
+    },
+    "birthday": "1943-14-09",
+    "ip": "85.226.91.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear north shake remain.\nAnimal send central blood because themselves. College happy attention fight. Health son trade painting eat box find.",
+        "bio": "North hand learn agree will late else. Control value assume son total popular. Successful degree own voice property stop move."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
