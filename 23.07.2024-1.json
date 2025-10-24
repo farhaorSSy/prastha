@@ -1,0 +1,25 @@
+{
+    "name": "Carl Simpson",
+    "age": 3,
+    "address": {
+        "street": "Alexandria Orchard",
+        "city": "Reynoldsstad",
+        "state": "Kentucky",
+        "zip": "07604"
+    },
+    "contact": {
+        "phone": "6117064111",
+        "servicePhone": "800622412"
+    },
+    "birthday": "2022-01-12",
+    "ip": "144.118.134.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount country red building nothing. Remember likely describe anyone.\nHit two reason past water follow.\nAir drop institution in treat. That investment often edge more knowledge card light.",
+        "bio": "Author mean fund year analysis. Middle particular garden friend drug onto resource send.\nGuy may part pressure teacher family east west."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
