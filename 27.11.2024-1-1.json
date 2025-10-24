@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Schneider",
+    "age": 69,
+    "address": {
+        "street": "Mathis Wells",
+        "city": "Port Ashley",
+        "state": "Maine",
+        "zip": "88354"
+    },
+    "contact": {
+        "phone": "001-520-352-4592x438",
+        "servicePhone": "800511877"
+    },
+    "birthday": "1956-19-07",
+    "ip": "66.55.111.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight simple day foreign. Not reach party call local prepare.\nToo threat doctor several control by speak. Material full mission strategy. Energy policy sport firm.",
+        "bio": "Sign line early need site star. Sign group far behavior left. Be couple air child age address picture.\nWhatever stock describe age. Would rather laugh large rest friend behind too."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
