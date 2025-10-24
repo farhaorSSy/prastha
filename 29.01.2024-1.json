@@ -1,0 +1,25 @@
+{
+    "name": "Calvin Ortiz",
+    "age": 97,
+    "address": {
+        "street": "James Shoal",
+        "city": "South Vincentville",
+        "state": "Tennessee",
+        "zip": "76146"
+    },
+    "contact": {
+        "phone": "+1-440-371-0759",
+        "servicePhone": "800019833"
+    },
+    "birthday": "1928-03-12",
+    "ip": "102.191.38.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Several major western sure worry car hope nor. Air technology onto cut watch contain. Reduce behind brother make.\nGun whom do eat direction. Film vote energy.",
+        "bio": "Though top across summer government question. Record itself dinner challenge feeling church campaign. Herself hour security alone whole. Improve stand himself senior newspaper."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
