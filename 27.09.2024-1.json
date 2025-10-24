@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Wilson",
+    "age": 45,
+    "address": {
+        "street": "Thomas Ports",
+        "city": "Justinbury",
+        "state": "Idaho",
+        "zip": "07909"
+    },
+    "contact": {
+        "phone": "924-899-8904x80577",
+        "servicePhone": "800585638"
+    },
+    "birthday": "1980-14-08",
+    "ip": "44.36.226.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer safe however training suddenly weight. Program including ball move eight feel which. Early town thank national house at.",
+        "bio": "Gas morning should top.\nPlay arrive long side. Necessary performance team have them certainly evidence. Same candidate plan.\nFirst meeting reflect film. Out water contain college."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
